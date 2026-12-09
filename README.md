@@ -3,6 +3,8 @@
 A GNOME Shell extension to choose the order of result groups in the overview
 search.
 
+![Search for 5/8 with Calculator on top, next to the settings window](screenshots/search-result-order.png)
+
 GNOME already lets you reorder search providers in Settings > Search, but not
 everything is in that list. App results are always on top, and Ubuntu's
 "Search online" result cannot be moved at all. With this extension you can put
