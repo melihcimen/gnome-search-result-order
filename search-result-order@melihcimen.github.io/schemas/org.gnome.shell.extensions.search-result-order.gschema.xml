@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.search-result-order" path="/org/gnome/shell/extensions/search-result-order/">
+    <key name="order" type="as">
+      <default><![CDATA[['applications', 'org.gnome.Calculator.desktop', 'web-search', 'org.gnome.Nautilus.desktop']]]></default>
+      <summary>Order of search result groups</summary>
+      <description>Provider keys, first one on top. 'applications' is the app results, 'web-search' is Ubuntu's web search provider, anything else is the desktop file ID of a search provider. Providers not in the list keep their normal order below.</description>
+    </key>
+  </schema>
+</schemalist>

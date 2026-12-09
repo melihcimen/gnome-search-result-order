@@ -1,0 +1,9 @@
+{
+  "uuid": "search-result-order@melihcimen.github.io",
+  "name": "Search Result Order",
+  "description": "Choose the order of result groups in the overview search, including app results and Ubuntu's web search, which the Settings app cannot move. The first result is what Enter opens, so this also picks what Enter does.",
+  "shell-version": ["50"],
+  "settings-schema": "org.gnome.shell.extensions.search-result-order",
+  "url": "https://github.com/melihcimen/gnome-search-result-order",
+  "version": 1
+}
