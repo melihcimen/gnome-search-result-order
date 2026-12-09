@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" width="128" alt=""></p>
+
 # Search Result Order
 
 A GNOME Shell extension to choose the order of result groups in the overview
