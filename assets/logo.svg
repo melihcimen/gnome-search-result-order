@@ -2,6 +2,6 @@
 <rect x="16" y="16" width="224" height="224" rx="48" fill="#2d2d2d"/>
 <rect x="16.5" y="16.5" width="223" height="223" rx="47.5" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
 
-<path d="M70 74 H150" stroke="#e95420" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M70 108 H130" stroke="#f6f5f4" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M70 142 H110" stroke="#f6f5f4" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<circle cx="162" cy="152" r="30" stroke="#f6f5f4" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M184 174 L206 196" stroke="#f6f5f4" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M104 80 H200" stroke="#f6f5f4" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M104 128 H184" stroke="#f6f5f4" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M104 176 H168" stroke="#f6f5f4" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M64 180 V80 M44 100 L64 80 L84 100" stroke="#e95420" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 </svg>
