@@ -5,5 +5,5 @@
   "shell-version": ["50"],
   "settings-schema": "org.gnome.shell.extensions.search-result-order",
   "url": "https://github.com/melihcimen/gnome-search-result-order",
-  "version": 1
+  "version": 2
 }

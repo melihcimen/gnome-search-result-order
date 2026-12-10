@@ -8,7 +8,14 @@ import {ExtensionPreferences} from 'resource:///org/gnome/Shell/Extensions/js/ex
 const SPECIAL = {
     'applications': ['Applications', 'view-app-grid-symbolic'],
     'web-search': ['Web search (Ubuntu)', 'system-search-symbolic'],
+    'open-path': ['Open Path (extension)', 'folder-open-symbolic'],
 };
+
+function openPathInstalled() {
+    const uuid = 'open-path@melihcimen.github.io';
+    return [GLib.get_user_data_dir(), ...GLib.get_system_data_dirs()].some(dir =>
+        GLib.file_test(GLib.build_filenamev([dir, 'gnome-shell', 'extensions', uuid]), GLib.FileTest.IS_DIR));
+}
 
 // Desktop file IDs of installed search providers, like gnome-shell finds them.
 function installedProviders() {
@@ -64,11 +71,13 @@ export default class SearchResultOrderPrefs extends ExtensionPreferences {
             // Saved order first, then anything installed that is not in it yet.
             const saved = settings.get_strv('order');
             const all = [...saved];
+            if (openPathInstalled() && !all.includes('open-path'))
+                all.unshift('open-path');
             for (const key of ['applications', 'web-search', ...installedProviders()]) {
                 if (!all.includes(key))
                     all.push(key);
             }
-            const keys = all.filter(k => describe(k));
+            const keys = all.filter(k => describe(k) && (k !== 'open-path' || openPathInstalled()));
 
             keys.forEach((key, i) => {
                 const [title, icon] = describe(key);

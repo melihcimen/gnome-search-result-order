@@ -5,6 +5,9 @@ import {SearchResultsView} from 'resource:///org/gnome/shell/ui/search.js';
 // Ubuntu's web search provider is not a remote provider, and its id is the
 // browser's desktop file, so it gets its own key.
 const WEB_SEARCH = 'web-search';
+// The Open Path extension's results only show up for paths, and they should
+// win over web search, so it goes first unless the order says otherwise.
+const OPEN_PATH = 'open-path';
 
 function keyOf(provider) {
     if (provider.constructor?.name === 'WebSearcherSearchProvider')
@@ -41,7 +44,9 @@ export default class SearchResultOrderExtension extends Extension {
         const order = this._settings.get_strv('order');
         const rank = p => {
             const i = order.indexOf(keyOf(p));
-            return i === -1 ? order.length : i;
+            if (i !== -1)
+                return i;
+            return keyOf(p) === OPEN_PATH ? -1 : order.length;
         };
         const sorted = providers
             .map((p, i) => [p, i])
